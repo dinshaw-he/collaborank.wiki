@@ -1,7 +1,7 @@
 # Welcome to the ColaboRank wiki!
 
 
-**Colaborank** is a tool to incentivize collaboration on tasks that typically aren't the most rewarding part of a daily workflow. Users will earn points for completing specific tasks and will be ranked based on those points, these points will determine ranking and award prizes.
+**Colaborank** is a tool to incentivize collaboration on tasks that typically aren't the most rewarding part of a daily workflow. Users will earn points for completing specific tasks and will be ranked based on those points.
 
 Users will earn points for:
 * Approving a PR
